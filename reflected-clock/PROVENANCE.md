@@ -1,0 +1,5 @@
+# Redistribution notes
+
+The local `jarvis-preview` configuration was the reference for the date/time formats, tile sizes, offsets and layer behavior. Its numbered PNGs, colon sprite and layout preview had no accompanying redistribution grant in that config directory. None are bundled, traced or needed. Instead, `ReflectedDigit.qml` draws seven-segment polygons and a faded mirror image at runtime. The date and suffix use the user's system font; no font file is distributed.
+
+The package license covers the provided QML implementation (including the replacement artwork), documentation and test files. It does not license Quickshell, Qt, system fonts, trademarks, third-party skins, or the separately supplied `preview.png`. Before publishing the screenshot, check rights to visible skin artwork and wallpaper and inspect for personal information. If clearance is uncertain, replace it with your own capture of the packaged clock against a plain background. Use the neutral package name; no affiliation with any franchise or original skin author is claimed.
