@@ -1,6 +1,6 @@
 # Reflected Clock
 
-![Reference screenshot of the desktop clock](preview.png)
+!reflected-clock/preview.png
 
 A passive Quickshell clock for a Wayland compositor with the layer-shell protocol (such as Hyprland). It shows the local date, 12-hour time and AM/PM, updating each minute. The transparent 275 × 120 panel sits 48 logical pixels from the bottom-left, passes clicks through, and reserves no desktop space. The screenshot is a reference supplied separately; the included digits are newly drawn, not identical skin sprites.
 
